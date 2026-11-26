@@ -998,7 +998,7 @@ propositions:
         citation_keys: [cover-2006-elements-information-theory]
         citation_role: methodological_source
       - type: citation
-        citation_keys: [kulkarni-2024-future-of-research-in-ai-driven-world]
+        citation_keys: [kulkarni-2024-future-research-ai]
         citation_role: theoretical_predecessor
         anchor: "AI-driven research future-state framing"
     provenance:
@@ -1042,11 +1042,11 @@ propositions:
       - type: log_anchor
         anchor: "SF1 (F1+F2): cascade verification catches AI fabrication at S-layer; same fabrication would be invisible to reader-reviewer at R layer."
       - type: citation
-        citation_keys: [kocak-levinthal-puranam-2023-dual-challenge-search-coordination]
+        citation_keys: [kocak-levinthal-puranam-2023-dual-challenge]
         citation_role: theoretical_predecessor
         anchor: "Search-and-coordination duality maps onto verification-cost-allocation problem."
       - type: citation
-        citation_keys: [kulkarni-2024-future-of-research-in-ai-driven-world]
+        citation_keys: [kulkarni-2024-future-research-ai]
         citation_role: motivating_problem
     ruled_out_rivals: [A1]
     provenance:
@@ -1081,12 +1081,12 @@ propositions:
         anchor: "T1: Heisenberg matrix-mechanics formulation + Schrödinger wave-mechanics formulation → mathematically equivalent (Schrödinger 1926 equivalence paper; von Neumann 1932). Existence proof for P4 in the historical record."
       - type: archival_record
         anchor: "[internal path removed] §III Über das Verhältnis (the equivalence paper)"
-        citation_keys: [schrodinger-1926-equivalence-heisenberg-wave-mechanics, vonneumann-1932-mathematical-foundations-quantum-mechanics]
+        citation_keys: [schrodinger-1926-verhaltnis-heisenberg-born, von-neumann-1932-mathematische-grundlagen]
         citation_role: replication_anchor
       - type: self_application
         anchor: "This paper's 5+ companion renderings (English academic / Russian academic / Substack practitioner / X long-form / slide deck) all preserve the spine and reach the same conclusions."
       - type: citation
-        citation_keys: [zharnikov-r15-ai-search-metamerism]
+        citation_keys: [zharnikov-2026-dimensional-collapse-ai-mediated-search]
         citation_role: theoretical_predecessor
         anchor: "Brand-level analog: distinct AI search renderings of the same brand substrate are metameric-equivalent under spine-preservation."
     ruled_out_rivals: [A2]
@@ -1257,7 +1257,7 @@ validation_cases:
       - id: H_T1_3
         statement: "The spines diverge at the methods layer (formalism, vocabulary, derivation paths) but the divergences are rendering-layer, not spine-layer — exactly the pattern P4 predicts."
     falsifier: "If the two extracted spines disagree on a central proposition without either being defective relative to the canonical secondary-literature consensus (Schrödinger 1926 equivalence + von Neumann 1932), P4 is falsified on this case."
-    motivating_literature: [merton-1961-singletons-multiples-scientific-discovery, simonton-1979-multiple-discovery-zeitgeist-genius-chance, bikard-2020-idea-twins-simultaneous-discoveries]
+    motivating_literature: [merton-1961-singletons-multiples, simonton-1979-multiple-discovery, bikard-2020-idea-twins-simultaneous-discoveries]
     provenance:
       created_by: "author ([internal ref removed] by author decision; replaces v0.2.0 Case A)"
       created_at: "2026-05-26"
@@ -1356,7 +1356,7 @@ corpus_precedents:
     description: "Organizational specification substrate as architecturally-prior asset under AI mediation. Cost-asymmetry analog at organizational rather than artifact unit."
     spine_nodes: [P2, P3, schema_human_operability]
     body_sections: ["Section 4.2 — Corpus parallels", "Section 5 — Theory"]
-  - paper_key: zharnikov-r15-ai-search-metamerism
+  - paper_key: "2026v"
     relationship: parallel_structure
     description: >-
       Brand-level analog of rendering-equivalence: distinct AI search results
@@ -1409,7 +1409,7 @@ corpus_precedents:
 # ============================================================================
 external_anchors:
   # Stream 5 — AI-mediated organizing (FORKed at v0.3.0 — replaces 4 fabricated v0.2.0 entries)
-  - citation_key: kulkarni-2024-future-of-research-in-ai-driven-world
+  - citation_key: kulkarni-2024-future-research-ai
     role: focal_independent_validation
     venue: "Journal of Management Inquiry"
     doi: "10.1177/10564926231219622"
@@ -1430,7 +1430,7 @@ external_anchors:
     body_sections: ["Discussion — Design Propositions (DP3, peer review)"]
     note: "Answerability-first account of AI in publishing (the standing to answer for a claim, not detection/provenance); role-indexed architecture with editorial LLMs as auditable recommenders — converges independently with DP3's substrate/judgment editorial split. Added 2026-07-04 (citation-only, no version bump)."
 
-  - citation_key: kocak-levinthal-puranam-2023-dual-challenge-search-coordination
+  - citation_key: kocak-levinthal-puranam-2023-dual-challenge
     role: theoretical_predecessor
     venue: "Organization Science 34(2): 851-869"
     doi: "10.1287/orsc.2022.1601"
@@ -1440,7 +1440,7 @@ external_anchors:
     body_sections: ["Section 4.1", "Section 8 — Discussion"]
     note: "Real Puranam-co-authored Org Sci paper; substitutes the fabricated Puranam-Raveendran 2024 AMR with a related theoretical predecessor."
 
-  - citation_key: grodal-omahony-2017-grand-challenge-displaced
+  - citation_key: grodal-omahony-2017-grand-challenge
     role: contrast_case
     venue: "Academy of Management Journal 60(5): 1801-1827"
     doi: "10.5465/amj.2015.0890"
@@ -1459,7 +1459,7 @@ external_anchors:
     body_sections: ["Section 2 — Theory"]
     note: "Canonical theory-journal anchor."
 
-  - citation_key: vonkrogh-2023-recognizing-research-opportunities-ai
+  - citation_key: von-krogh-roberson-gruber-2023-recognizing-research
     role: motivating_problem
     venue: "Academy of Management Journal 66(2): 367-373"
     doi: "10.5465/amj.2023.4002"
@@ -1470,7 +1470,7 @@ external_anchors:
   # v0.5.0 NEW per the AI-assisted prior-art pass (missing prior art).
   # Crossref-verified by operator 2026-05-26; the pass's suggested DOI 10.1287/orsc.1040.0073
   # was incorrect (resolves to Feldman 2004); correct DOI is 10.1287/orsc.1040.0094.
-  - citation_key: carlile-2004-transferring-translating-transforming-boundaries
+  - citation_key: carlile-2004-transferring-translating-transforming
     role: theoretical_predecessor
     venue: "Organization Science 15(5): 555-568"
     doi: "10.1287/orsc.1040.0094"
@@ -1489,7 +1489,7 @@ external_anchors:
 
   # v0.6.0 NEW per the AI-assisted prior-art pass (missing prior art).
   # The original boundary-object source Carlile operationalized for organizations.
-  - citation_key: star-griesemer-1989-boundary-objects-museum-vertebrate
+  - citation_key: star-griesemer-1989-boundary-objects
     role: theoretical_predecessor
     venue: "Social Studies of Science 19(3): 387-420"
     doi: "10.1177/030631289019003001"
@@ -1508,7 +1508,7 @@ external_anchors:
 
   # v0.6.0 NEW per the AI-assisted prior-art pass (missing prior art).
   # Canonical meaning/meaningfulness review in organizational behavior.
-  - citation_key: rosso-dekas-wrzesniewski-2010-meaning-of-work
+  - citation_key: rosso-dekas-wrzesniewski-2010-meaning-work
     role: theoretical_predecessor
     venue: "Research in Organizational Behavior 30: 91-127"
     doi: "10.1016/j.riob.2010.09.001"
@@ -1529,7 +1529,7 @@ external_anchors:
   # constitute a fundamental advance in organization theory…?"). Both
   # Crossref-verified [internal ref removed]-prime 2026-05-26; both PDFs in main repo
   # [internal path removed] corpus.
-  - citation_key: liebeskind-1996-knowledge-strategy-theory-firm
+  - citation_key: liebeskind-1996-knowledge-strategy
     role: theoretical_predecessor
     venue: "Strategic Management Journal 17(S2): 93-107 (winter special issue)"
     doi: "10.1002/smj.4250171109"
@@ -1547,7 +1547,7 @@ external_anchors:
       is a fundamental organization-theory advance or an AI-era domain
       framework.
 
-  - citation_key: nickerson-zenger-2004-knowledge-based-theory-firm-problem-solving
+  - citation_key: nickerson-zenger-2004-knowledge-based-theory
     role: theoretical_predecessor
     venue: "Organization Science 15(6): 617-632"
     doi: "10.1287/orsc.1040.0093"
@@ -1567,7 +1567,7 @@ external_anchors:
   # v0.7.0 NEW — Bechky-Okhuysen 2011 role-theory anchor (the AI-assisted prior-art pass HIGH).
   # DOI correction: AI-suggested 10.5465/amj.2011.60215091 which does
   # NOT resolve; correct DOI is 10.5465/amj.2011.60263060 (Crossref-verified).
-  - citation_key: bechky-okhuysen-2011-expecting-unexpected-swat-film
+  - citation_key: bechky-okhuysen-2011-expecting-unexpected
     role: theoretical_predecessor
     venue: "Academy of Management Journal 54(2): 239-261"
     doi: "10.5465/amj.2011.60263060"
@@ -1592,7 +1592,7 @@ external_anchors:
   # and search" DOES exist (DOI 10.1002/smj.3350; Crossref-verified;
   # online-published 2021, journal-issue 2023). Different topic from
   # AI-suggested but a real Felin-Zenger 2023 SMJ paper engageable here.
-  - citation_key: felin-kauffman-zenger-2023-resource-origins-search
+  - citation_key: felin-2023-441021212146-httpsdoiorg101002smj3350
     role: theoretical_predecessor
     venue: "Strategic Management Journal 44(6): 1514-1533"
     doi: "10.1002/smj.3350"
@@ -1629,7 +1629,7 @@ external_anchors:
   # Annals "Social Media and Their Affordances for Organizing" DOES exist
   # (DOI 10.5465/annals.2015.0144; Crossref-verified). Different venue +
   # title from AI-suggested but a real Leonardi-Vaast 2017 paper.
-  - citation_key: leonardi-vaast-2017-social-media-affordances-organizing
+  - citation_key: leonardi-vaast-2017-social-media-affordances
     role: theoretical_predecessor
     venue: "Academy of Management Annals 11(1): 150-188"
     doi: "10.5465/annals.2015.0144"
@@ -1663,7 +1663,7 @@ external_anchors:
 
   # real-adjacent anchors. 7 anchors total: 5 Crossref-verified AI-suggested
   # suggestions + 2 user-supplied real-adjacent for NF4/NF5 hallucinations.
-  - citation_key: murray-rhymer-sirmon-2021-conjoined-agency
+  - citation_key: murray-2021-humans-technology-forms
     role: theoretical_predecessor
     venue: "Academy of Management Review"
     doi: "10.5465/amr.2019.0186"
@@ -1676,7 +1676,7 @@ external_anchors:
       pairing forms to structural-substrate-versus-judgment-class
       pairing at the role level.
 
-  - citation_key: kellogg-valentine-christin-2020-algorithms-at-work
+  - citation_key: kellogg-valentine-christin-2020-algorithms-work
     role: theoretical_predecessor
     venue: "Academy of Management Annals 14(1): 366-410"
     doi: "10.5465/annals.2018.0174"
@@ -1689,7 +1689,7 @@ external_anchors:
       framework specifies the role architecture under which judgment
       retention is structurally rather than politically necessary.
 
-  - citation_key: lebovitz-levina-lifshitz-assaf-2021-ai-ground-truth
+  - citation_key: lebovitz-levina-lifshitz-2021-ai-ground-truth
     role: theoretical_predecessor
     venue: "MIS Quarterly 45(3): 1501-1525"
     doi: "10.25300/misq/2021/16564"
@@ -1701,7 +1701,7 @@ external_anchors:
       verification-cost asymmetries on expert ground truth. Direct
       empirical grounding for SF1 and P3.
 
-  - citation_key: lebovitz-lifshitz-assaf-levina-2022-engage-or-not-ai
+  - citation_key: lebovitz-lifshitz-levina-2022-engage-or-not
     role: theoretical_predecessor
     venue: "Organization Science 33(1): 126-148"
     doi: "10.1287/orsc.2021.1549"
@@ -1714,7 +1714,7 @@ external_anchors:
       judgment-stays-with-human pattern the framework predicts. Strong
       Org Sci anchor. Bonus find during Crossref verification.
 
-  - citation_key: faraj-pachidi-sayegh-2018-learning-algorithm
+  - citation_key: faraj-pachidi-sayegh-2018-working-organizing
     role: theoretical_predecessor
     venue: "Information and Organization 28(1): 62-70"
     doi: "10.1016/j.infoandorg.2018.02.005"
@@ -1727,7 +1727,7 @@ external_anchors:
       answers at Operator level six years later under capable
       generative AI.
 
-  - citation_key: bailey-barley-2010-teaching-learning-ecologies
+  - citation_key: bailey-barley-2010-teaching-learning
     role: theoretical_predecessor
     venue: "Organization Science 22(1): 262-285"
     doi: "10.1287/orsc.1090.0511"
@@ -1742,7 +1742,7 @@ external_anchors:
       Operator's era-dependent projection extends this environment-
       shaping logic to operator-internal operation-class projection.
 
-  - citation_key: leonardi-pilny-treem-sharma-2024-ai-organizational-communication
+  - citation_key: leonardi-pilny-treem-sharma-2024-ai-org-comm
     role: theoretical_predecessor
     venue: "Organizational Communication Theory and Research (book; Ch 22)"
     doi: "10.1515/9783110718508-023"
@@ -1766,7 +1766,7 @@ external_anchors:
   # Baiyere 2025 I&O + Seidel-O'Mahony 2014 Org Sci + Berente-Seidel-Safadi
   # 2019 ISR for hallucinated Seidel-Berente 2023 Org Sci) + Brynjolfsson-
   # Li-Raymond 2025 QJE (the suggesting model self-flagged uncertain but verified real).
-  - citation_key: brynjolfsson-li-raymond-2025-generative-ai-at-work
+  - citation_key: brynjolfsson-2025-generative-ai-at
     role: theoretical_predecessor
     venue: "Quarterly Journal of Economics 140(2): 889-942"
     doi: "10.1093/qje/qjae044"
@@ -1787,7 +1787,7 @@ external_anchors:
       are the binding constraint (less-experienced workers) less where
       judgment operations are (most-experienced workers).
 
-  - citation_key: dell-acqua-mcfowland-mollick-2023-jagged-technological-frontier
+  - citation_key: dell-acqua-2023-jagged-frontier
     role: theoretical_predecessor
     venue: "SSRN Electronic Journal (Harvard Business School Working Paper 24-013)"
     doi: "10.2139/ssrn.4573321"
@@ -1803,7 +1803,7 @@ external_anchors:
       / judgment partition supplies a principled basis for predicting
       the jagged pattern Dell'Acqua et al. document descriptively.
 
-  - citation_key: berente-gu-recker-2021-managing-artificial-intelligence
+  - citation_key: berente-gu-recker-2021-managing-artificial
     role: theoretical_predecessor
     venue: "MIS Quarterly 45(3): 1433-1450"
     doi: "10.25300/misq/2021/16274"
@@ -1817,7 +1817,7 @@ external_anchors:
       organizational-management dimension of the framework's
       practical-implications subsection.
 
-  - citation_key: grodal-ha-hood-2024-humans-machines-generative-ai-category
+  - citation_key: grodal-cohen-hood-2024-humans-machines
     role: theoretical_predecessor
     venue: "Organization Theory 5(3) (venue-corrected from the AI-assisted prior-art pass's suggested AMJ)"
     doi: "10.1177/26317877241275125"
@@ -1832,7 +1832,7 @@ external_anchors:
       emerging through the human-AI boundary-making process the paper
       formalizes structurally.
 
-  - citation_key: marchetti-puranam-2025-less-hierarchical-stronger-cultures
+  - citation_key: marchetti-puranam-2025-less-hierarchical
     role: theoretical_predecessor
     venue: "Strategic Management Journal 47(2): 463-493"
     doi: "10.1002/smj.70020"
@@ -1851,7 +1851,7 @@ external_anchors:
       coordination via shared substrate-as-culture. Engaged in
       Discussion KBV-positioning subsection.
 
-  - citation_key: seidel-berente-baiyere-2025-stability-change-digital-transformation
+  - citation_key: seidel-berente-baiyere-2025-stability-change
     role: theoretical_predecessor
     venue: "Information and Organization 35(2): 100564"
     doi: "10.1016/j.infoandorg.2025.100564"
@@ -1887,7 +1887,7 @@ external_anchors:
       framework's substrate / rendering decomposition supplies a
       principled architecture for.
 
-  - citation_key: berente-seidel-safadi-2019-data-driven-theory-development
+  - citation_key: berente-seidel-safadi-2019-data-driven
     role: methodological_source
     venue: "Information Systems Research 30(1): 50-64"
     doi: "10.1287/isre.2018.0774"
@@ -1905,7 +1905,7 @@ external_anchors:
       similar discipline at the rendering-from-substrate cycle.
 
   # v0.6.0 NEW per PIVOT-SPLIT: Paper B 2026ap empirical companion pointer.
-  - citation_key: zharnikov-2026ap-meaningfulness-empirical-companion
+  - citation_key: zharnikov-2026ap-same-meaning-different-prose
     role: empirical_companion
     venue: "Zenodo working paper (in iterative development per PAPER_B_2026ap_SCOPING.md)"
     doi: "TBD at Paper B v1.0.0 Zenodo upload (post-Paper-A-Phase-3-GO)"
@@ -1922,7 +1922,7 @@ external_anchors:
       lab-cohort data. Each version cites Paper A 2026ao DOI as
       theoretical foundation.
   # Stream 8 — multiple-discovery sociology of science (NEW v0.3.0)
-  - citation_key: merton-1961-singletons-multiples-scientific-discovery
+  - citation_key: merton-1961-singletons-multiples
     role: theoretical_predecessor
     venue: "Proceedings of the American Philosophical Society 105(5): 470-486"
     doi: null
@@ -1932,7 +1932,7 @@ external_anchors:
     body_sections: ["Section 7.1 — Validation Case T1: motivating literature"]
     note: "Multiple-discovery hypothesis: independent discovery of the same idea is structurally inevitable under shared substrate conditions."
 
-  - citation_key: simonton-1979-multiple-discovery-zeitgeist-genius-chance
+  - citation_key: simonton-1979-multiple-discovery
     role: theoretical_predecessor
     venue: "Journal of Personality and Social Psychology 37(9): 1603-1616"
     doi: "10.1037/0022-3514.37.9.1603"
@@ -1942,7 +1942,7 @@ external_anchors:
     body_sections: ["Section 7.1 — Validation Case T1: motivating literature"]
     note: "Title correction at a working version: actual title is '...Zeitgeist, genius, or chance?' not '...Zuckerman's theory revisited' (Crossref-confirmed). Quantitative model of multiple-discovery frequency."
 
-  - citation_key: bikard-2020-idea-twins-simultaneous-discoveries-research-tool
+  - citation_key: bikard-2020-idea-twins
     role: methodological_source
     venue: "Strategic Management Journal 41(8): 1528-1543"
     doi: "10.1002/smj.3162"
@@ -1962,7 +1962,7 @@ external_anchors:
       relevant for any Phase-3 extension of the meaningfulness paper.
 
   # Stream 7a — quantum mechanics primary sources (T1 validation case; NEW v0.3.0)
-  - citation_key: heisenberg-1925-quantum-theoretical-reinterpretation
+  - citation_key: heisenberg-1925-quantentheoretische
     role: data_source
     venue: "Zeitschrift für Physik 33: 879-893 (English in van der Waerden 1968 *Sources of QM*)"
     doi: null
@@ -1980,7 +1980,7 @@ external_anchors:
     spine_nodes: [T1]
     body_sections: ["Section 7.1 — Validation Case T1"]
 
-  - citation_key: born-heisenberg-jordan-1926-three-men-paper
+  - citation_key: born-heisenberg-jordan-1926-zur-quantenmechanik-ii
     role: data_source
     venue: "Zeitschrift für Physik 35: 557-615 (English in van der Waerden 1968)"
     doi: null
@@ -1989,7 +1989,7 @@ external_anchors:
     spine_nodes: [T1]
     body_sections: ["Section 7.1 — Validation Case T1"]
 
-  - citation_key: heisenberg-1926-mehrkorperproblem-resonanz
+  - citation_key: heisenberg-1926-mehrkrperproblem-und-resonanz-der
     role: data_source_extended_T1
     venue: "Zeitschrift für Physik 38: 411-426"
     doi: "10.1007/BF01397160"
@@ -1999,7 +1999,7 @@ external_anchors:
     body_sections: ["Section 7.1 — extended (multi-body + resonance demonstration that matrix mechanics scales)"]
     note: "Heisenberg's multi-body quantum mechanics paper; demonstrates matrix-mechanics generalization beyond one-electron systems."
 
-  - citation_key: heisenberg-1926-spektra-zwei-elektronen
+  - citation_key: heisenberg-1926-ber-die-spektra-von
     role: data_source_extended_T1
     venue: "Zeitschrift für Physik 39: 499-518"
     doi: "10.1007/BF01322090"
@@ -2009,7 +2009,7 @@ external_anchors:
     body_sections: ["Section 7.1 — extended"]
     note: "Two-electron spectra; demonstrates matrix-mechanics application to helium and other multi-electron atoms."
 
-  - citation_key: pauli-1926-wasserstoffspektrum-neue-quantenmechanik
+  - citation_key: pauli-1926-wasserstoffspektrum-vom-standpunkt
     role: replication_anchor
     venue: "Zeitschrift für Physik A 36(5): 336-363"
     doi: null
@@ -2026,7 +2026,7 @@ external_anchors:
       Strengthens T1's natural-experiment status. Cited without PDF
       acquisition; metadata-defensible at academic standard.
 
-  - citation_key: pauli-1927-quantenmechanik-magnetischen-elektrons
+  - citation_key: pauli-1927-quantenmechanik-magnetischen
     role: replication_anchor
     venue: "Zeitschrift für Physik 43: 601-623"
     doi: null
@@ -2055,7 +2055,7 @@ external_anchors:
       Historical Existence Proof (Non-Management Domain)"). Pauli 1927
       strengthens the historical- record evidence without expanding
       main-body weight.
-  - citation_key: born-1926-quantenmechanik-stossvorgaenge
+  - citation_key: born-heisenberg-jordan-1926-zur-quantenmechanik-ii
     role: theoretical_predecessor
     venue: "Zeitschrift für Physik 37(12): 863-867"
     doi: null
@@ -2071,7 +2071,7 @@ external_anchors:
       Born's probability interpretation — schema v0.2's L_S2 limitation in
       the Schrödinger spine names this.
 
-  - citation_key: heisenberg-1985-schwankungserscheinungen-collected-works
+  - citation_key: heisenberg-1985-schwankungserscheinungen-und-quantenmechanik
     role: archival_record
     venue: "Heisenberg Gesammelte Werke / Collected Works, Springer 1985"
     doi: "10.1007/978-3-642-61659-4_29"
@@ -2081,7 +2081,7 @@ external_anchors:
     body_sections: ["Section 7.1 — Validation Case T1 (Heisenberg's own retrospective on fluctuation phenomena; auxiliary)"]
     note: "Heisenberg's collected-works archival reprint of 'Schwankungserscheinungen und Quantenmechanik'; auxiliary historical reference."
 
-  - citation_key: schrodinger-1926-quantisierung-als-eigenwertproblem
+  - citation_key: schrodinger-1926-quantisierung-eigenwertproblem
     role: data_source
     venue: "Annalen der Physik (parts I-IV, 1926). English in *Collected Papers on Wave Mechanics* (Blackie 1928)"
     doi: null
@@ -2090,7 +2090,7 @@ external_anchors:
     spine_nodes: [T1]
     body_sections: ["Section 7.1 — Validation Case T1"]
 
-  - citation_key: schrodinger-1926-equivalence-heisenberg-wave-mechanics
+  - citation_key: schrodinger-1926-verhaltnis-heisenberg-born
     role: replication_anchor
     venue: "Annalen der Physik 79: 734-756 (English in *Collected Papers on Wave Mechanics* 1928)"
     doi: null
@@ -2100,7 +2100,7 @@ external_anchors:
     body_sections: ["Section 7.1 — Validation Case T1 (the equivalence demonstration)"]
     note: "The critical document for P4: Schrödinger himself shows matrix mechanics and wave mechanics are mathematically equivalent — the natural-experiment confirmation of rendering-equivalence."
 
-  - citation_key: vonneumann-1932-mathematical-foundations-quantum-mechanics
+  - citation_key: von-neumann-1932-mathematische-grundlagen
     role: replication_anchor
     venue: "Springer 1932 (German); Princeton 1955 (English); new edition 2018"
     doi: "10.1515/9781400889921"
@@ -2110,7 +2110,7 @@ external_anchors:
     body_sections: ["Section 7.1 — Validation Case T1 (formal Hilbert-space equivalence)"]
     note: "Acquired a working version by operator. The rigorous Hilbert-space functional-analytic foundation of the matrix-vs-wave-mechanics equivalence; canonical formal-equivalence citation."
 
-  - citation_key: merton-1961-singletons-multiples-scientific-discovery-acquired
+  - citation_key: merton-1961-singletons-multiples
     role: theoretical_predecessor
     venue: "Proceedings of the American Philosophical Society 105(5): 470-486"
     doi: null
@@ -2129,7 +2129,7 @@ external_anchors:
     spine_nodes: [P2, intervention, M3]
     body_sections: ["Section 5", "Section 11 — Calibrated simulation"]
 
-  - citation_key: nakajima-2026-log-is-the-agent
+  - citation_key: nakajima-2026-log-is-agent
     role: theoretical_predecessor
     venue: "arXiv:2605.21997 [cs.AI]"
     doi: null
@@ -2139,7 +2139,7 @@ external_anchors:
 
   # ----- v0.8.0 additions -----
 
-  - citation_key: cornelissen-hollerer-seidl-2021-theorizing-forms
+  - citation_key: cornelissen-hollerer-seidl-2021-what-theory-is
     role: theorizing-forms_positioning
     venue: "Organization Theory 2(3)"
     doi: "10.1177/26317877211020328"
@@ -2148,7 +2148,7 @@ external_anchors:
     body_sections: ["Section 3 — Theory positioning"]
     note: "Theorizing-forms taxonomy locates the Operator-role contribution within organization-theory scholarship's typology of theory contributions; useful for Section-3 positioning."
 
-  - citation_key: grimes-vonKrogh-feuerriegel-rink-gruber-2023-scarcity-to-abundance
+  - citation_key: grimes-vonkrogh-2023-scarcity-abundance
     role: scholarship-in-genAI-era_framing
     venue: "Academy of Management Journal 66(6)"
     doi: "10.5465/amj.2023.4006"
@@ -2157,7 +2157,7 @@ external_anchors:
     body_sections: ["Section 3 — Theory positioning", "Section 10 — Discussion / Implications"]
     note: "Scarcity-to-abundance framing of scholarship in the GenAI era; supplies the field-level intervention this paper's Operator-role-as-projection move extends to the artifact level."
 
-  - citation_key: alavi-leidner-mousavi-2024-km-perspective-genai
+  - citation_key: alavi-leidner-mousavi-2024-knowledge-management-genai
     role: km_foundational_lens
     venue: "Journal of the Association for Information Systems 25(1)"
     doi: "10.17705/1jais.00859"
